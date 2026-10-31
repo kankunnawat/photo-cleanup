@@ -1,0 +1,4 @@
+00:00–00:04  Pick a month to clean up.
+00:04–00:10  Swipe right to keep a photo.
+00:10–00:16  Swipe left to queue it for deletion.
+00:16–00:24  Check your choices in the review. Nothing deletes until you confirm.
