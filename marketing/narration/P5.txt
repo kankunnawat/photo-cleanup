@@ -1,0 +1,3 @@
+00:00–00:08  Before you delete, check whether you use iCloud Photos.
+00:08–00:17  With iCloud Photos on, deleting here also deletes from iCloud and your other devices.
+00:17–00:26  Back up first. Deleted photos stay in Recently Deleted. Emptying it is permanent.
