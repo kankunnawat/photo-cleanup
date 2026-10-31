@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 out/
-public/*.wav
-public/*.aiff
+public/P1.mp3
+public/P5.mp3

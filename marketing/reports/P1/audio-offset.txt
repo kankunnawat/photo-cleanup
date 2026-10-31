@@ -1,0 +1,7 @@
+render audio vs P1-reference.wav
+sample_rate: 48000
+render_samples: 598016  ref_samples: 545664
+lag_samples: 2048  (positive = render audio late)
+lag_ms: 42.667
+normalized_peak: 1.0000
+verdict (<1 ms): FAIL

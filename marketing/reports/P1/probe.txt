@@ -1,0 +1,186 @@
+== file
+/Users/bitazza/.t3/worktrees/photo-cleanup/t3-d37eb492/marketing/out/P1.mp4
+
+== streams + format
+[STREAM]
+index=0
+codec_name=h264
+codec_long_name=H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+profile=High
+codec_type=video
+codec_tag_string=avc1
+codec_tag=0x31637661
+mime_codec_string=avc1.640028
+width=1080
+height=1920
+coded_width=1080
+coded_height=1920
+has_b_frames=2
+sample_aspect_ratio=1:1
+display_aspect_ratio=9:16
+pix_fmt=yuvj420p
+level=40
+color_range=pc
+color_space=bt470bg
+color_transfer=unknown
+color_primaries=unknown
+chroma_location=center
+field_order=progressive
+is_avc=true
+nal_length_size=4
+id=0x1
+r_frame_rate=30/1
+avg_frame_rate=30/1
+time_base=1/90000
+start_pts=0
+start_time=0.000000
+duration_ts=1116000
+duration=12.400000
+bit_rate=1356371
+max_bit_rate=N/A
+bits_per_raw_sample=8
+nb_frames=372
+nb_read_frames=N/A
+nb_read_packets=N/A
+extradata_size=51
+DISPOSITION:default=1
+DISPOSITION:dub=0
+DISPOSITION:original=0
+DISPOSITION:comment=0
+DISPOSITION:lyrics=0
+DISPOSITION:karaoke=0
+DISPOSITION:forced=0
+DISPOSITION:hearing_impaired=0
+DISPOSITION:visual_impaired=0
+DISPOSITION:clean_effects=0
+DISPOSITION:attached_pic=0
+DISPOSITION:timed_thumbnails=0
+DISPOSITION:non_diegetic=0
+DISPOSITION:captions=0
+DISPOSITION:descriptions=0
+DISPOSITION:metadata=0
+DISPOSITION:dependent=0
+DISPOSITION:still_image=0
+DISPOSITION:multilayer=0
+TAG:language=und
+TAG:handler_name=VideoHandler
+TAG:encoder=Lavc61.19.100 libx264
+[SIDE_DATA]
+side_data_type=ICC Profile
+[/SIDE_DATA]
+[/STREAM]
+[STREAM]
+index=1
+codec_name=aac
+codec_long_name=AAC (Advanced Audio Coding)
+profile=LC
+codec_type=audio
+codec_tag_string=mp4a
+codec_tag=0x6134706d
+mime_codec_string=mp4a.40.2
+sample_fmt=fltp
+sample_rate=48000
+channels=2
+channel_layout=stereo
+bits_per_sample=0
+initial_padding=0
+id=0x2
+r_frame_rate=0/0
+avg_frame_rate=0/0
+time_base=1/48000
+start_pts=0
+start_time=0.000000
+duration_ts=598016
+duration=12.458667
+bit_rate=317374
+max_bit_rate=N/A
+bits_per_raw_sample=N/A
+nb_frames=584
+nb_read_frames=N/A
+nb_read_packets=N/A
+extradata_size=2
+DISPOSITION:default=1
+DISPOSITION:dub=0
+DISPOSITION:original=0
+DISPOSITION:comment=0
+DISPOSITION:lyrics=0
+DISPOSITION:karaoke=0
+DISPOSITION:forced=0
+DISPOSITION:hearing_impaired=0
+DISPOSITION:visual_impaired=0
+DISPOSITION:clean_effects=0
+DISPOSITION:attached_pic=0
+DISPOSITION:timed_thumbnails=0
+DISPOSITION:non_diegetic=0
+DISPOSITION:captions=0
+DISPOSITION:descriptions=0
+DISPOSITION:metadata=0
+DISPOSITION:dependent=0
+DISPOSITION:still_image=0
+DISPOSITION:multilayer=0
+TAG:language=und
+TAG:handler_name=SoundHandler
+[/STREAM]
+[FORMAT]
+filename=/Users/bitazza/.t3/worktrees/photo-cleanup/t3-d37eb492/marketing/out/P1.mp4
+nb_streams=2
+nb_programs=0
+nb_stream_groups=0
+format_name=mov,mp4,m4a,3gp,3g2,mj2
+format_long_name=QuickTime / MOV
+start_time=0.000000
+duration=12.458667
+size=2612181
+bit_rate=1677342
+probe_score=100
+TAG:major_brand=isom
+TAG:minor_version=512
+TAG:compatible_brands=isomiso2avc1mp41
+TAG:encoder=Lavf61.7.100
+TAG:comment=Made with Remotion 4.0.529
+[/FORMAT]
+
+== video (decoded frame count)
+codec_name=h264
+profile=High
+width=1080
+height=1920
+pix_fmt=yuvj420p
+color_range=pc
+color_space=bt470bg
+color_transfer=unknown
+color_primaries=unknown
+r_frame_rate=30/1
+avg_frame_rate=30/1
+nb_read_frames=372
+
+== audio
+codec_name=aac
+profile=LC
+sample_rate=48000
+channels=2
+channel_layout=stereo
+start_time=0.000000
+duration=12.458667
+bit_rate=317374
+
+== duration (container)
+duration=12.458667
+
+== loudness (EBU R128, true peak)
+[Parsed_ebur128_0 @ 0xa28c0d2c0] Summary:
+
+  Integrated loudness:
+    I:         -22.0 LUFS
+    Threshold: -32.6 LUFS
+
+  Loudness range:
+    LRA:         2.7 LU
+    Threshold: -43.1 LUFS
+    LRA low:   -24.3 LUFS
+    LRA high:  -21.6 LUFS
+
+  True peak:
+    Peak:       -8.4 dBFS
+[out#0/null @ 0xa28c0cc00] video:0KiB audio:2336KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:12.45 bitrate=N/A speed= 194x elapsed=0:00:00.06    
